@@ -1,26 +1,26 @@
 {
-  "total_hotspots": 4,
+  "total_hotspots": 3,
   "likely_wildfires": 0,
   "possible_wildfires": 0,
-  "thermal_anomalies": 4,
-  "hotspots_in_protected_areas": 3,
+  "thermal_anomalies": 3,
+  "hotspots_in_protected_areas": 2,
   "top_provinces": [
-    {
-      "province": "Ratanakiri",
-      "count": 2
-    },
-    {
-      "province": "Kampong Cham",
-      "count": 1
-    },
     {
       "province": "Preah Vihear",
       "count": 1
+    },
+    {
+      "province": "Ratanakiri",
+      "count": 1
+    },
+    {
+      "province": "Tboung Khmum",
+      "count": 1
     }
   ],
-  "last_updated": "2026-11-30T02:35:54.472119+07:00",
+  "last_updated": "2026-11-30T09:15:59.407828+07:00",
   "date_range": {
-    "start": "2026-11-28",
+    "start": "2026-11-29",
     "end": "2026-11-29"
   }
 }
