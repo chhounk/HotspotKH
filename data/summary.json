@@ -6,23 +6,27 @@
   "hotspots_in_protected_areas": 9,
   "top_provinces": [
     {
+      "province": "Ratanakiri",
+      "count": 7
+    },
+    {
       "province": "Kratie",
       "count": 6
     },
     {
-      "province": "Ratanakiri",
-      "count": 6
-    },
-    {
       "province": "Tboung Khmum",
-      "count": 5
+      "count": 4
     },
     {
       "province": "Preah Vihear",
-      "count": 5
+      "count": 4
     },
     {
       "province": "Kampot",
+      "count": 2
+    },
+    {
+      "province": "Mondulkiri",
       "count": 2
     },
     {
@@ -34,17 +38,13 @@
       "count": 1
     },
     {
-      "province": "Mondulkiri",
-      "count": 1
-    },
-    {
       "province": "Oddar Meanchey",
       "count": 1
     }
   ],
-  "last_updated": "2026-11-30T19:28:01.253432+07:00",
+  "last_updated": "2026-12-01T12:14:31.923506+07:00",
   "date_range": {
-    "start": "2026-11-29",
-    "end": "2026-11-30"
+    "start": "2026-11-30",
+    "end": "2026-12-01"
   }
 }
