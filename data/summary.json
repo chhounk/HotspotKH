@@ -1,50 +1,74 @@
 {
-  "total_hotspots": 29,
-  "likely_wildfires": 1,
-  "possible_wildfires": 2,
-  "thermal_anomalies": 26,
-  "hotspots_in_protected_areas": 9,
+  "total_hotspots": 210,
+  "likely_wildfires": 7,
+  "possible_wildfires": 29,
+  "thermal_anomalies": 174,
+  "hotspots_in_protected_areas": 77,
   "top_provinces": [
     {
       "province": "Ratanakiri",
-      "count": 7
+      "count": 60
     },
     {
       "province": "Kratie",
-      "count": 6
-    },
-    {
-      "province": "Tboung Khmum",
-      "count": 4
+      "count": 52
     },
     {
       "province": "Preah Vihear",
+      "count": 45
+    },
+    {
+      "province": "Mondulkiri",
+      "count": 17
+    },
+    {
+      "province": "Oddar Meanchey",
+      "count": 16
+    },
+    {
+      "province": "Kampong Cham",
+      "count": 5
+    },
+    {
+      "province": "Banteay Meanchey",
       "count": 4
+    },
+    {
+      "province": "Svay Rieng",
+      "count": 3
     },
     {
       "province": "Kampot",
       "count": 2
     },
     {
-      "province": "Mondulkiri",
-      "count": 2
-    },
-    {
-      "province": "Kampong Cham",
-      "count": 2
-    },
-    {
-      "province": "Kampong Chhnang",
+      "province": "Prey Veng",
       "count": 1
     },
     {
-      "province": "Oddar Meanchey",
+      "province": "Kandal",
+      "count": 1
+    },
+    {
+      "province": "Koh Kong",
+      "count": 1
+    },
+    {
+      "province": "Tboung Khmum",
+      "count": 1
+    },
+    {
+      "province": "Battambang",
+      "count": 1
+    },
+    {
+      "province": "Kampong Speu",
       "count": 1
     }
   ],
-  "last_updated": "2026-12-01T12:14:31.923506+07:00",
+  "last_updated": "2026-12-02T07:31:17.900289+07:00",
   "date_range": {
-    "start": "2026-11-30",
+    "start": "2026-12-01",
     "end": "2026-12-01"
   }
 }
