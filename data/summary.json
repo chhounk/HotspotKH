@@ -1,21 +1,21 @@
 {
-  "total_hotspots": 152,
+  "total_hotspots": 159,
   "likely_wildfires": 7,
   "possible_wildfires": 48,
-  "thermal_anomalies": 97,
-  "hotspots_in_protected_areas": 46,
+  "thermal_anomalies": 104,
+  "hotspots_in_protected_areas": 49,
   "top_provinces": [
     {
       "province": "Preah Vihear",
+      "count": 39
+    },
+    {
+      "province": "Mondulkiri",
       "count": 38
     },
     {
       "province": "Ratanakiri",
-      "count": 36
-    },
-    {
-      "province": "Mondulkiri",
-      "count": 35
+      "count": 38
     },
     {
       "province": "Kratie",
@@ -48,9 +48,13 @@
     {
       "province": "Kampong Chhnang",
       "count": 1
+    },
+    {
+      "province": "Takeo",
+      "count": 1
     }
   ],
-  "last_updated": "2026-12-04T21:06:38.636887+07:00",
+  "last_updated": "2026-12-05T05:13:13.764505+07:00",
   "date_range": {
     "start": "2026-12-03",
     "end": "2026-12-04"
