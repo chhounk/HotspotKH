@@ -1,25 +1,25 @@
 {
-  "total_hotspots": 212,
+  "total_hotspots": 222,
   "likely_wildfires": 0,
   "possible_wildfires": 20,
-  "thermal_anomalies": 192,
-  "hotspots_in_protected_areas": 69,
+  "thermal_anomalies": 202,
+  "hotspots_in_protected_areas": 74,
   "top_provinces": [
     {
       "province": "Battambang",
       "count": 48
     },
     {
+      "province": "Ratanakiri",
+      "count": 40
+    },
+    {
       "province": "Preah Vihear",
       "count": 36
     },
     {
-      "province": "Ratanakiri",
-      "count": 32
-    },
-    {
       "province": "Oddar Meanchey",
-      "count": 24
+      "count": 25
     },
     {
       "province": "Banteay Meanchey",
@@ -31,7 +31,7 @@
     },
     {
       "province": "Mondulkiri",
-      "count": 12
+      "count": 13
     },
     {
       "province": "Kampong Thom",
@@ -70,7 +70,7 @@
       "count": 1
     }
   ],
-  "last_updated": "2026-12-06T21:45:07.290190+07:00",
+  "last_updated": "2026-12-07T05:06:27.621602+07:00",
   "date_range": {
     "start": "2026-12-05",
     "end": "2026-12-06"
