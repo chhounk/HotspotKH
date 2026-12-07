@@ -1,78 +1,78 @@
 {
-  "total_hotspots": 222,
+  "total_hotspots": 168,
   "likely_wildfires": 0,
-  "possible_wildfires": 20,
-  "thermal_anomalies": 202,
-  "hotspots_in_protected_areas": 74,
+  "possible_wildfires": 8,
+  "thermal_anomalies": 160,
+  "hotspots_in_protected_areas": 55,
   "top_provinces": [
     {
       "province": "Battambang",
-      "count": 48
-    },
-    {
-      "province": "Ratanakiri",
-      "count": 40
+      "count": 45
     },
     {
       "province": "Preah Vihear",
-      "count": 36
+      "count": 30
+    },
+    {
+      "province": "Ratanakiri",
+      "count": 28
     },
     {
       "province": "Oddar Meanchey",
-      "count": 25
+      "count": 21
     },
     {
       "province": "Banteay Meanchey",
-      "count": 18
+      "count": 16
     },
     {
       "province": "Kratie",
-      "count": 15
+      "count": 10
     },
     {
       "province": "Mondulkiri",
-      "count": 13
-    },
-    {
-      "province": "Kampong Thom",
-      "count": 6
-    },
-    {
-      "province": "Kampong Speu",
       "count": 5
     },
     {
-      "province": "Koh Kong",
+      "province": "Kampong Thom",
       "count": 3
-    },
-    {
-      "province": "Tboung Khmum",
-      "count": 3
-    },
-    {
-      "province": "Pursat",
-      "count": 3
-    },
-    {
-      "province": "Svay Rieng",
-      "count": 2
-    },
-    {
-      "province": "Kampong Chhnang",
-      "count": 2
     },
     {
       "province": "Kampot",
       "count": 2
     },
     {
+      "province": "Kampong Speu",
+      "count": 2
+    },
+    {
+      "province": "Svay Rieng",
+      "count": 1
+    },
+    {
       "province": "Prey Veng",
+      "count": 1
+    },
+    {
+      "province": "Kampong Chhnang",
+      "count": 1
+    },
+    {
+      "province": "Tboung Khmum",
+      "count": 1
+    },
+    {
+      "province": "Pursat",
+      "count": 1
+    },
+    {
+      "province": "Koh Kong",
       "count": 1
     }
   ],
-  "last_updated": "2026-12-07T05:06:27.621602+07:00",
+  "last_updated": "2026-12-07T11:46:58.433945+07:00",
   "date_range": {
-    "start": "2026-12-05",
+    "start": "2026-12-06",
     "end": "2026-12-06"
   }
 }
