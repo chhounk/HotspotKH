@@ -1,9 +1,9 @@
 {
-  "total_hotspots": 588,
+  "total_hotspots": 601,
   "likely_wildfires": 4,
   "possible_wildfires": 128,
-  "thermal_anomalies": 456,
-  "hotspots_in_protected_areas": 248,
+  "thermal_anomalies": 469,
+  "hotspots_in_protected_areas": 252,
   "top_provinces": [
     {
       "province": "Ratanakiri",
@@ -11,7 +11,7 @@
     },
     {
       "province": "Preah Vihear",
-      "count": 114
+      "count": 117
     },
     {
       "province": "Mondulkiri",
@@ -23,7 +23,7 @@
     },
     {
       "province": "Oddar Meanchey",
-      "count": 31
+      "count": 34
     },
     {
       "province": "Battambang",
@@ -42,8 +42,16 @@
       "count": 9
     },
     {
+      "province": "Kampong Thom",
+      "count": 6
+    },
+    {
       "province": "Pursat",
-      "count": 3
+      "count": 4
+    },
+    {
+      "province": "Kampong Chhnang",
+      "count": 2
     },
     {
       "province": "Koh Kong",
@@ -54,15 +62,7 @@
       "count": 2
     },
     {
-      "province": "Kampong Thom",
-      "count": 1
-    },
-    {
       "province": "Kandal",
-      "count": 1
-    },
-    {
-      "province": "Kampong Chhnang",
       "count": 1
     },
     {
@@ -70,7 +70,7 @@
       "count": 1
     }
   ],
-  "last_updated": "2026-12-16T23:21:49.070724+07:00",
+  "last_updated": "2026-12-17T06:36:18.426294+07:00",
   "date_range": {
     "start": "2026-12-15",
     "end": "2026-12-16"
