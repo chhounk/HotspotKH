@@ -1,84 +1,76 @@
 {
-  "total_hotspots": 1012,
-  "likely_wildfires": 5,
-  "possible_wildfires": 179,
-  "thermal_anomalies": 828,
-  "hotspots_in_protected_areas": 394,
+  "total_hotspots": 612,
+  "likely_wildfires": 2,
+  "possible_wildfires": 84,
+  "thermal_anomalies": 526,
+  "hotspots_in_protected_areas": 217,
   "top_provinces": [
     {
       "province": "Ratanakiri",
-      "count": 272
+      "count": 154
     },
     {
       "province": "Preah Vihear",
-      "count": 219
+      "count": 154
     },
     {
       "province": "Kratie",
-      "count": 155
+      "count": 78
     },
     {
       "province": "Mondulkiri",
-      "count": 138
-    },
-    {
-      "province": "Oddar Meanchey",
-      "count": 49
-    },
-    {
-      "province": "Battambang",
-      "count": 42
+      "count": 73
     },
     {
       "province": "Banteay Meanchey",
-      "count": 39
+      "count": 33
     },
     {
-      "province": "Svay Rieng",
-      "count": 30
+      "province": "Oddar Meanchey",
+      "count": 33
+    },
+    {
+      "province": "Battambang",
+      "count": 23
     },
     {
       "province": "Kampong Thom",
-      "count": 22
+      "count": 20
+    },
+    {
+      "province": "Svay Rieng",
+      "count": 12
     },
     {
       "province": "Kampong Speu",
-      "count": 14
+      "count": 10
     },
     {
       "province": "Kampong Cham",
-      "count": 7
-    },
-    {
-      "province": "Pursat",
       "count": 6
     },
     {
-      "province": "Koh Kong",
-      "count": 4
-    },
-    {
       "province": "Tboung Khmum",
-      "count": 4
-    },
-    {
-      "province": "Stung Treng",
-      "count": 3
-    },
-    {
-      "province": "Kampong Chhnang",
-      "count": 2
+      "count": 5
     },
     {
       "province": "Prey Veng",
       "count": 2
     },
     {
-      "province": "Kandal",
-      "count": 1
+      "province": "Koh Kong",
+      "count": 2
+    },
+    {
+      "province": "Pursat",
+      "count": 2
     },
     {
       "province": "Kampot",
+      "count": 1
+    },
+    {
+      "province": "Stung Treng",
       "count": 1
     },
     {
@@ -86,13 +78,17 @@
       "count": 1
     },
     {
+      "province": "Kandal",
+      "count": 1
+    },
+    {
       "province": "Takeo",
       "count": 1
     }
   ],
-  "last_updated": "2026-12-18T04:33:24.329623+07:00",
+  "last_updated": "2026-12-18T09:51:44.243706+07:00",
   "date_range": {
-    "start": "2026-12-16",
+    "start": "2026-12-17",
     "end": "2026-12-17"
   }
 }
