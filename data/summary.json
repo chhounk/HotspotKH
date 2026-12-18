@@ -1,13 +1,13 @@
 {
-  "total_hotspots": 906,
+  "total_hotspots": 917,
   "likely_wildfires": 2,
   "possible_wildfires": 150,
-  "thermal_anomalies": 754,
-  "hotspots_in_protected_areas": 376,
+  "thermal_anomalies": 765,
+  "hotspots_in_protected_areas": 378,
   "top_provinces": [
     {
       "province": "Ratanakiri",
-      "count": 255
+      "count": 258
     },
     {
       "province": "Preah Vihear",
@@ -15,11 +15,11 @@
     },
     {
       "province": "Kratie",
-      "count": 142
+      "count": 146
     },
     {
       "province": "Mondulkiri",
-      "count": 117
+      "count": 118
     },
     {
       "province": "Oddar Meanchey",
@@ -47,11 +47,11 @@
     },
     {
       "province": "Kampong Cham",
-      "count": 6
+      "count": 7
     },
     {
       "province": "Tboung Khmum",
-      "count": 5
+      "count": 6
     },
     {
       "province": "Siem Reap",
@@ -78,19 +78,19 @@
       "count": 2
     },
     {
+      "province": "Takeo",
+      "count": 2
+    },
+    {
       "province": "Kampot",
       "count": 1
     },
     {
       "province": "Kandal",
       "count": 1
-    },
-    {
-      "province": "Takeo",
-      "count": 1
     }
   ],
-  "last_updated": "2026-12-18T22:28:01.972231+07:00",
+  "last_updated": "2026-12-19T04:20:22.077720+07:00",
   "date_range": {
     "start": "2026-12-17",
     "end": "2026-12-18"
