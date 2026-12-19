@@ -1,17 +1,17 @@
 {
-  "total_hotspots": 343,
+  "total_hotspots": 359,
   "likely_wildfires": 0,
   "possible_wildfires": 77,
-  "thermal_anomalies": 266,
-  "hotspots_in_protected_areas": 176,
+  "thermal_anomalies": 282,
+  "hotspots_in_protected_areas": 181,
   "top_provinces": [
     {
       "province": "Ratanakiri",
-      "count": 106
+      "count": 112
     },
     {
       "province": "Kratie",
-      "count": 69
+      "count": 70
     },
     {
       "province": "Preah Vihear",
@@ -19,7 +19,7 @@
     },
     {
       "province": "Mondulkiri",
-      "count": 45
+      "count": 46
     },
     {
       "province": "Oddar Meanchey",
@@ -27,7 +27,7 @@
     },
     {
       "province": "Battambang",
-      "count": 10
+      "count": 11
     },
     {
       "province": "Svay Rieng",
@@ -38,6 +38,10 @@
       "count": 7
     },
     {
+      "province": "Kampong Thom",
+      "count": 3
+    },
+    {
       "province": "Kampong Chhnang",
       "count": 2
     },
@@ -46,15 +50,15 @@
       "count": 2
     },
     {
-      "province": "Kampong Thom",
-      "count": 1
+      "province": "Takeo",
+      "count": 2
+    },
+    {
+      "province": "Pursat",
+      "count": 2
     },
     {
       "province": "Stung Treng",
-      "count": 1
-    },
-    {
-      "province": "Takeo",
       "count": 1
     },
     {
@@ -64,9 +68,17 @@
     {
       "province": "Kampong Cham",
       "count": 1
+    },
+    {
+      "province": "Kampot",
+      "count": 1
+    },
+    {
+      "province": "Phnom Penh",
+      "count": 1
     }
   ],
-  "last_updated": "2026-12-20T01:56:11.606661+07:00",
+  "last_updated": "2026-12-20T06:36:52.089618+07:00",
   "date_range": {
     "start": "2026-12-18",
     "end": "2026-12-19"
