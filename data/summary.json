@@ -1,86 +1,66 @@
 {
-  "total_hotspots": 359,
+  "total_hotspots": 54,
   "likely_wildfires": 0,
-  "possible_wildfires": 77,
-  "thermal_anomalies": 282,
-  "hotspots_in_protected_areas": 181,
+  "possible_wildfires": 11,
+  "thermal_anomalies": 43,
+  "hotspots_in_protected_areas": 20,
   "top_provinces": [
     {
-      "province": "Ratanakiri",
-      "count": 112
-    },
-    {
-      "province": "Kratie",
-      "count": 70
-    },
-    {
       "province": "Preah Vihear",
-      "count": 57
-    },
-    {
-      "province": "Mondulkiri",
-      "count": 46
-    },
-    {
-      "province": "Oddar Meanchey",
-      "count": 33
+      "count": 13
     },
     {
       "province": "Battambang",
-      "count": 11
+      "count": 9
     },
     {
-      "province": "Svay Rieng",
-      "count": 7
+      "province": "Ratanakiri",
+      "count": 8
     },
     {
       "province": "Banteay Meanchey",
       "count": 7
     },
     {
-      "province": "Kampong Thom",
+      "province": "Oddar Meanchey",
+      "count": 4
+    },
+    {
+      "province": "Svay Rieng",
       "count": 3
-    },
-    {
-      "province": "Kampong Chhnang",
-      "count": 2
-    },
-    {
-      "province": "Siem Reap",
-      "count": 2
-    },
-    {
-      "province": "Takeo",
-      "count": 2
     },
     {
       "province": "Pursat",
       "count": 2
     },
     {
-      "province": "Stung Treng",
-      "count": 1
+      "province": "Kampong Thom",
+      "count": 2
     },
     {
-      "province": "Tboung Khmum",
-      "count": 1
-    },
-    {
-      "province": "Kampong Cham",
-      "count": 1
+      "province": "Kratie",
+      "count": 2
     },
     {
       "province": "Kampot",
       "count": 1
     },
     {
+      "province": "Takeo",
+      "count": 1
+    },
+    {
       "province": "Phnom Penh",
+      "count": 1
+    },
+    {
+      "province": "Mondulkiri",
       "count": 1
     }
   ],
-  "last_updated": "2026-12-20T06:36:52.089618+07:00",
+  "last_updated": "2026-12-20T09:30:38.215382+07:00",
   "date_range": {
-    "start": "2026-12-18",
+    "start": "2026-12-19",
     "end": "2026-12-19"
   }
 }
