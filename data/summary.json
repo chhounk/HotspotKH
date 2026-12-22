@@ -1,81 +1,77 @@
 {
-  "total_hotspots": 1095,
-  "likely_wildfires": 16,
-  "possible_wildfires": 224,
-  "thermal_anomalies": 855,
-  "hotspots_in_protected_areas": 340,
+  "total_hotspots": 818,
+  "likely_wildfires": 9,
+  "possible_wildfires": 195,
+  "thermal_anomalies": 614,
+  "hotspots_in_protected_areas": 260,
   "top_provinces": [
     {
       "province": "Mondulkiri",
-      "count": 234
+      "count": 189
     },
     {
       "province": "Kratie",
-      "count": 203
-    },
-    {
-      "province": "Preah Vihear",
-      "count": 149
+      "count": 160
     },
     {
       "province": "Ratanakiri",
-      "count": 135
+      "count": 124
     },
     {
-      "province": "Banteay Meanchey",
-      "count": 120
+      "province": "Preah Vihear",
+      "count": 103
     },
     {
       "province": "Oddar Meanchey",
-      "count": 89
+      "count": 74
+    },
+    {
+      "province": "Banteay Meanchey",
+      "count": 57
     },
     {
       "province": "Battambang",
-      "count": 60
+      "count": 34
     },
     {
       "province": "Kampong Thom",
-      "count": 22
+      "count": 18
     },
     {
       "province": "Svay Rieng",
-      "count": 21
+      "count": 17
     },
     {
       "province": "Kampong Speu",
-      "count": 19
+      "count": 13
     },
     {
       "province": "Kampot",
-      "count": 14
+      "count": 9
     },
     {
       "province": "Pursat",
-      "count": 6
+      "count": 5
     },
     {
       "province": "Tboung Khmum",
-      "count": 6
-    },
-    {
-      "province": "Koh Kong",
-      "count": 5
+      "count": 4
     },
     {
       "province": "Kampong Chhnang",
-      "count": 5
+      "count": 3
     },
     {
       "province": "Kandal",
       "count": 2
     },
     {
-      "province": "Stung Treng",
+      "province": "Koh Kong",
       "count": 2
     },
     {
-      "province": "Siem Reap",
-      "count": 1
+      "province": "Stung Treng",
+      "count": 2
     },
     {
       "province": "Prey Veng",
@@ -86,9 +82,9 @@
       "count": 1
     }
   ],
-  "last_updated": "2026-12-22T05:16:15.456840+07:00",
+  "last_updated": "2026-12-22T11:30:31.678508+07:00",
   "date_range": {
-    "start": "2026-12-20",
+    "start": "2026-12-21",
     "end": "2026-12-21"
   }
 }
