@@ -1,90 +1,86 @@
 {
-  "total_hotspots": 1371,
-  "likely_wildfires": 28,
-  "possible_wildfires": 174,
-  "thermal_anomalies": 1169,
-  "hotspots_in_protected_areas": 533,
+  "total_hotspots": 493,
+  "likely_wildfires": 0,
+  "possible_wildfires": 52,
+  "thermal_anomalies": 441,
+  "hotspots_in_protected_areas": 214,
   "top_provinces": [
     {
       "province": "Preah Vihear",
-      "count": 253
+      "count": 108
     },
     {
       "province": "Ratanakiri",
-      "count": 237
+      "count": 95
     },
     {
       "province": "Banteay Meanchey",
-      "count": 178
-    },
-    {
-      "province": "Kratie",
-      "count": 168
-    },
-    {
-      "province": "Mondulkiri",
-      "count": 166
+      "count": 68
     },
     {
       "province": "Oddar Meanchey",
-      "count": 137
+      "count": 51
+    },
+    {
+      "province": "Mondulkiri",
+      "count": 50
     },
     {
       "province": "Battambang",
-      "count": 92
+      "count": 36
     },
     {
       "province": "Svay Rieng",
-      "count": 57
+      "count": 29
     },
     {
-      "province": "Kampot",
-      "count": 26
-    },
-    {
-      "province": "Kampong Speu",
-      "count": 16
-    },
-    {
-      "province": "Stung Treng",
-      "count": 8
-    },
-    {
-      "province": "Siem Reap",
-      "count": 8
-    },
-    {
-      "province": "Kampong Thom",
-      "count": 7
-    },
-    {
-      "province": "Koh Kong",
-      "count": 6
-    },
-    {
-      "province": "Kampong Chhnang",
-      "count": 4
-    },
-    {
-      "province": "Tboung Khmum",
-      "count": 4
+      "province": "Kratie",
+      "count": 27
     },
     {
       "province": "Pursat",
+      "count": 7
+    },
+    {
+      "province": "Kampot",
+      "count": 5
+    },
+    {
+      "province": "Kampong Speu",
+      "count": 4
+    },
+    {
+      "province": "Stung Treng",
+      "count": 4
+    },
+    {
+      "province": "Koh Kong",
       "count": 2
+    },
+    {
+      "province": "Kampong Thom",
+      "count": 2
+    },
+    {
+      "province": "Siem Reap",
+      "count": 2
+    },
+    {
+      "province": "Kampong Chhnang",
+      "count": 1
     },
     {
       "province": "Takeo",
       "count": 1
     },
     {
-      "province": "Kampong Cham",
+      "province": "Kandal",
       "count": 1
     }
   ],
-  "last_updated": "2026-12-24T01:16:49.144588+07:00",
+  "last_updated": "2026-12-24T07:57:55.487030+07:00",
   "date_range": {
-    "start": "2026-12-22",
+    "start": "2026-12-23",
     "end": "2026-12-23"
   }
 }
