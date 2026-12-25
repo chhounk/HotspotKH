@@ -1,84 +1,52 @@
 {
-  "total_hotspots": 830,
+  "total_hotspots": 337,
   "likely_wildfires": 9,
-  "possible_wildfires": 130,
-  "thermal_anomalies": 691,
-  "hotspots_in_protected_areas": 358,
+  "possible_wildfires": 78,
+  "thermal_anomalies": 250,
+  "hotspots_in_protected_areas": 144,
   "top_provinces": [
     {
       "province": "Ratanakiri",
-      "count": 170
-    },
-    {
-      "province": "Preah Vihear",
-      "count": 155
-    },
-    {
-      "province": "Banteay Meanchey",
-      "count": 117
+      "count": 75
     },
     {
       "province": "Mondulkiri",
-      "count": 103
+      "count": 53
+    },
+    {
+      "province": "Banteay Meanchey",
+      "count": 49
+    },
+    {
+      "province": "Preah Vihear",
+      "count": 47
     },
     {
       "province": "Oddar Meanchey",
-      "count": 96
+      "count": 45
     },
     {
       "province": "Kratie",
-      "count": 65
+      "count": 38
     },
     {
       "province": "Svay Rieng",
-      "count": 44
-    },
-    {
-      "province": "Battambang",
-      "count": 40
+      "count": 15
     },
     {
       "province": "Kampong Speu",
-      "count": 9
+      "count": 5
     },
     {
-      "province": "Pursat",
-      "count": 7
-    },
-    {
-      "province": "Kampot",
-      "count": 6
-    },
-    {
-      "province": "Stung Treng",
+      "province": "Battambang",
       "count": 4
-    },
-    {
-      "province": "Siem Reap",
-      "count": 3
-    },
-    {
-      "province": "Koh Kong",
-      "count": 2
-    },
-    {
-      "province": "Kampong Thom",
-      "count": 2
     },
     {
       "province": "Kampong Cham",
       "count": 2
     },
     {
-      "province": "Kampong Chhnang",
-      "count": 1
-    },
-    {
-      "province": "Takeo",
-      "count": 1
-    },
-    {
-      "province": "Kandal",
+      "province": "Kampot",
       "count": 1
     },
     {
@@ -86,13 +54,17 @@
       "count": 1
     },
     {
+      "province": "Siem Reap",
+      "count": 1
+    },
+    {
       "province": "Tboung Khmum",
       "count": 1
     }
   ],
-  "last_updated": "2026-12-25T05:25:19.252113+07:00",
+  "last_updated": "2026-12-25T10:32:43.059453+07:00",
   "date_range": {
-    "start": "2026-12-23",
+    "start": "2026-12-24",
     "end": "2026-12-24"
   }
 }
