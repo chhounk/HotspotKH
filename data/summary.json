@@ -1,73 +1,53 @@
 {
-  "total_hotspots": 547,
-  "likely_wildfires": 29,
-  "possible_wildfires": 137,
-  "thermal_anomalies": 381,
-  "hotspots_in_protected_areas": 227,
+  "total_hotspots": 306,
+  "likely_wildfires": 20,
+  "possible_wildfires": 60,
+  "thermal_anomalies": 226,
+  "hotspots_in_protected_areas": 116,
   "top_provinces": [
     {
       "province": "Preah Vihear",
-      "count": 96
-    },
-    {
-      "province": "Ratanakiri",
-      "count": 91
-    },
-    {
-      "province": "Mondulkiri",
-      "count": 78
+      "count": 77
     },
     {
       "province": "Kratie",
-      "count": 70
+      "count": 44
     },
     {
-      "province": "Banteay Meanchey",
-      "count": 68
+      "province": "Mondulkiri",
+      "count": 44
     },
     {
       "province": "Oddar Meanchey",
-      "count": 67
+      "count": 38
+    },
+    {
+      "province": "Banteay Meanchey",
+      "count": 28
     },
     {
       "province": "Battambang",
-      "count": 23
+      "count": 25
     },
     {
-      "province": "Svay Rieng",
-      "count": 15
+      "province": "Ratanakiri",
+      "count": 18
     },
     {
       "province": "Kampong Thom",
-      "count": 13
+      "count": 17
     },
     {
       "province": "Kampong Speu",
-      "count": 10
-    },
-    {
-      "province": "Kampot",
-      "count": 4
+      "count": 5
     },
     {
       "province": "Pursat",
       "count": 4
     },
     {
-      "province": "Kampong Cham",
-      "count": 2
-    },
-    {
-      "province": "Prey Veng",
-      "count": 1
-    },
-    {
-      "province": "Siem Reap",
-      "count": 1
-    },
-    {
-      "province": "Tboung Khmum",
-      "count": 1
+      "province": "Kampot",
+      "count": 3
     },
     {
       "province": "Stung Treng",
@@ -82,9 +62,9 @@
       "count": 1
     }
   ],
-  "last_updated": "2026-12-26T03:17:37.764267+07:00",
+  "last_updated": "2026-12-26T07:41:58.706817+07:00",
   "date_range": {
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "end": "2026-12-25"
   }
 }
