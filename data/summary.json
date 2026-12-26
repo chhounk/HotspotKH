@@ -1,70 +1,90 @@
 {
-  "total_hotspots": 306,
-  "likely_wildfires": 20,
-  "possible_wildfires": 60,
-  "thermal_anomalies": 226,
-  "hotspots_in_protected_areas": 116,
+  "total_hotspots": 1197,
+  "likely_wildfires": 40,
+  "possible_wildfires": 254,
+  "thermal_anomalies": 903,
+  "hotspots_in_protected_areas": 363,
   "top_provinces": [
     {
-      "province": "Preah Vihear",
-      "count": 77
+      "province": "Kratie",
+      "count": 260
     },
     {
-      "province": "Kratie",
-      "count": 44
+      "province": "Preah Vihear",
+      "count": 238
     },
     {
       "province": "Mondulkiri",
-      "count": 44
-    },
-    {
-      "province": "Oddar Meanchey",
-      "count": 38
-    },
-    {
-      "province": "Banteay Meanchey",
-      "count": 28
-    },
-    {
-      "province": "Battambang",
-      "count": 25
+      "count": 196
     },
     {
       "province": "Ratanakiri",
-      "count": 18
+      "count": 148
+    },
+    {
+      "province": "Banteay Meanchey",
+      "count": 129
+    },
+    {
+      "province": "Oddar Meanchey",
+      "count": 98
+    },
+    {
+      "province": "Battambang",
+      "count": 50
     },
     {
       "province": "Kampong Thom",
+      "count": 24
+    },
+    {
+      "province": "Svay Rieng",
       "count": 17
     },
     {
       "province": "Kampong Speu",
-      "count": 5
+      "count": 12
     },
     {
       "province": "Pursat",
-      "count": 4
-    },
-    {
-      "province": "Kampot",
-      "count": 3
+      "count": 8
     },
     {
       "province": "Stung Treng",
-      "count": 1
+      "count": 5
+    },
+    {
+      "province": "Kampot",
+      "count": 4
+    },
+    {
+      "province": "Kampong Chhnang",
+      "count": 2
+    },
+    {
+      "province": "Koh Kong",
+      "count": 2
     },
     {
       "province": "Kandal",
       "count": 1
     },
     {
-      "province": "Kampong Chhnang",
+      "province": "Prey Veng",
+      "count": 1
+    },
+    {
+      "province": "Tboung Khmum",
+      "count": 1
+    },
+    {
+      "province": "Siem Reap",
       "count": 1
     }
   ],
-  "last_updated": "2026-12-26T07:41:58.706817+07:00",
+  "last_updated": "2026-12-26T16:09:50.012488+07:00",
   "date_range": {
     "start": "2026-12-25",
-    "end": "2026-12-25"
+    "end": "2026-12-26"
   }
 }
