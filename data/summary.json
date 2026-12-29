@@ -1,10 +1,102 @@
 {
-  "total_hotspots": 0,
-  "likely_wildfires": 0,
-  "possible_wildfires": 0,
-  "thermal_anomalies": 0,
-  "hotspots_in_protected_areas": 0,
-  "top_provinces": [],
-  "last_updated": "2026-12-29T12:57:16.905899+07:00",
-  "date_range": {}
+  "total_hotspots": 2207,
+  "likely_wildfires": 19,
+  "possible_wildfires": 338,
+  "thermal_anomalies": 1850,
+  "hotspots_in_protected_areas": 755,
+  "top_provinces": [
+    {
+      "province": "Kratie",
+      "count": 478
+    },
+    {
+      "province": "Ratanakiri",
+      "count": 410
+    },
+    {
+      "province": "Mondulkiri",
+      "count": 409
+    },
+    {
+      "province": "Preah Vihear",
+      "count": 262
+    },
+    {
+      "province": "Banteay Meanchey",
+      "count": 150
+    },
+    {
+      "province": "Oddar Meanchey",
+      "count": 148
+    },
+    {
+      "province": "Battambang",
+      "count": 113
+    },
+    {
+      "province": "Svay Rieng",
+      "count": 90
+    },
+    {
+      "province": "Kampot",
+      "count": 21
+    },
+    {
+      "province": "Kampong Thom",
+      "count": 21
+    },
+    {
+      "province": "Kampong Speu",
+      "count": 19
+    },
+    {
+      "province": "Siem Reap",
+      "count": 19
+    },
+    {
+      "province": "Pursat",
+      "count": 18
+    },
+    {
+      "province": "Stung Treng",
+      "count": 13
+    },
+    {
+      "province": "Kampong Cham",
+      "count": 10
+    },
+    {
+      "province": "Kampong Chhnang",
+      "count": 7
+    },
+    {
+      "province": "Kandal",
+      "count": 6
+    },
+    {
+      "province": "Tboung Khmum",
+      "count": 5
+    },
+    {
+      "province": "Prey Veng",
+      "count": 4
+    },
+    {
+      "province": "Koh Kong",
+      "count": 2
+    },
+    {
+      "province": "Phnom Penh",
+      "count": 1
+    },
+    {
+      "province": "Takeo",
+      "count": 1
+    }
+  ],
+  "last_updated": "2026-12-29T21:02:39.175190+07:00",
+  "date_range": {
+    "start": "2026-12-28",
+    "end": "2026-12-29"
+  }
 }
