@@ -1,76 +1,80 @@
 {
-  "total_hotspots": 1004,
-  "likely_wildfires": 16,
-  "possible_wildfires": 222,
-  "thermal_anomalies": 766,
-  "hotspots_in_protected_areas": 327,
+  "total_hotspots": 1719,
+  "likely_wildfires": 53,
+  "possible_wildfires": 366,
+  "thermal_anomalies": 1300,
+  "hotspots_in_protected_areas": 639,
   "top_provinces": [
     {
-      "province": "Kratie",
-      "count": 200
-    },
-    {
       "province": "Ratanakiri",
-      "count": 192
-    },
-    {
-      "province": "Mondulkiri",
-      "count": 178
+      "count": 308
     },
     {
       "province": "Preah Vihear",
-      "count": 112
+      "count": 296
+    },
+    {
+      "province": "Kratie",
+      "count": 278
+    },
+    {
+      "province": "Mondulkiri",
+      "count": 238
     },
     {
       "province": "Banteay Meanchey",
-      "count": 73
-    },
-    {
-      "province": "Battambang",
-      "count": 66
+      "count": 155
     },
     {
       "province": "Oddar Meanchey",
-      "count": 65
+      "count": 145
+    },
+    {
+      "province": "Battambang",
+      "count": 124
     },
     {
       "province": "Svay Rieng",
-      "count": 29
+      "count": 32
     },
     {
       "province": "Kampong Thom",
-      "count": 21
-    },
-    {
-      "province": "Kampot",
-      "count": 14
+      "count": 24
     },
     {
       "province": "Kampong Speu",
-      "count": 10
+      "count": 23
+    },
+    {
+      "province": "Kampot",
+      "count": 16
     },
     {
       "province": "Pursat",
-      "count": 8
-    },
-    {
-      "province": "Stung Treng",
-      "count": 8
-    },
-    {
-      "province": "Siem Reap",
-      "count": 8
+      "count": 16
     },
     {
       "province": "Kampong Cham",
-      "count": 7
+      "count": 13
+    },
+    {
+      "province": "Stung Treng",
+      "count": 13
     },
     {
       "province": "Kampong Chhnang",
-      "count": 6
+      "count": 12
+    },
+    {
+      "province": "Siem Reap",
+      "count": 11
     },
     {
       "province": "Tboung Khmum",
+      "count": 8
+    },
+    {
+      "province": "Koh Kong",
       "count": 4
     },
     {
@@ -82,9 +86,9 @@
       "count": 1
     }
   ],
-  "last_updated": "2026-12-30T10:51:42.425989+07:00",
+  "last_updated": "2026-12-30T20:14:54.200488+07:00",
   "date_range": {
     "start": "2026-12-29",
-    "end": "2026-12-29"
+    "end": "2026-12-30"
   }
 }
