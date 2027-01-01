@@ -1,88 +1,92 @@
 {
-  "total_hotspots": 574,
-  "likely_wildfires": 34,
-  "possible_wildfires": 154,
-  "thermal_anomalies": 386,
-  "hotspots_in_protected_areas": 220,
+  "total_hotspots": 1513,
+  "likely_wildfires": 36,
+  "possible_wildfires": 310,
+  "thermal_anomalies": 1167,
+  "hotspots_in_protected_areas": 539,
   "top_provinces": [
     {
       "province": "Ratanakiri",
-      "count": 158
-    },
-    {
-      "province": "Mondulkiri",
-      "count": 92
-    },
-    {
-      "province": "Preah Vihear",
-      "count": 74
+      "count": 341
     },
     {
       "province": "Kratie",
-      "count": 56
+      "count": 246
     },
     {
-      "province": "Battambang",
-      "count": 45
+      "province": "Preah Vihear",
+      "count": 210
+    },
+    {
+      "province": "Mondulkiri",
+      "count": 199
     },
     {
       "province": "Banteay Meanchey",
-      "count": 39
+      "count": 158
+    },
+    {
+      "province": "Battambang",
+      "count": 104
     },
     {
       "province": "Oddar Meanchey",
-      "count": 27
+      "count": 89
     },
     {
       "province": "Svay Rieng",
-      "count": 18
-    },
-    {
-      "province": "Tboung Khmum",
-      "count": 14
+      "count": 31
     },
     {
       "province": "Kampong Speu",
-      "count": 12
+      "count": 25
     },
     {
       "province": "Siem Reap",
-      "count": 9
+      "count": 22
+    },
+    {
+      "province": "Tboung Khmum",
+      "count": 15
     },
     {
       "province": "Kampong Cham",
-      "count": 8
-    },
-    {
-      "province": "Prey Veng",
-      "count": 5
-    },
-    {
-      "province": "Kampong Thom",
-      "count": 4
-    },
-    {
-      "province": "Kampot",
-      "count": 3
-    },
-    {
-      "province": "Kandal",
-      "count": 3
-    },
-    {
-      "province": "Kampong Chhnang",
-      "count": 3
+      "count": 13
     },
     {
       "province": "Pursat",
-      "count": 3
+      "count": 11
+    },
+    {
+      "province": "Kampong Thom",
+      "count": 11
+    },
+    {
+      "province": "Prey Veng",
+      "count": 10
     },
     {
       "province": "Stung Treng",
-      "count": 1
+      "count": 8
+    },
+    {
+      "province": "Kampot",
+      "count": 6
+    },
+    {
+      "province": "Kandal",
+      "count": 6
+    },
+    {
+      "province": "Kampong Chhnang",
+      "count": 5
+    },
+    {
+      "province": "Koh Kong",
+      "count": 3
     }
   ],
-  "last_updated": "2027-01-01T17:21:56.032312+07:00",
+  "last_updated": "2027-01-02T02:07:45.696404+07:00",
   "date_range": {
     "start": "2026-12-31",
     "end": "2027-01-01"
